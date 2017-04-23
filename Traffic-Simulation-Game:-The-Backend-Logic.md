@@ -19,3 +19,9 @@ The second option, on the other hand, requires more preparation before the actua
 
 ## Backend Development: Integration with Frontend Library
 Some further considerations to be taken into account are the frontend tools that are employed. We have discovered a JavaScript library called cytoscape.js that is designed for network graphs. Cytoscape provides a plethora of functions in their API so that it will be easier to implemented network graphs on a web application. While this definitely makes our lives easier as developers, it also introduced certain constraints, especially to the backend. More specifically, while the logic may not change, the implementation will be modified along with our choice of frontend library.
+
+## Backend Development: Game Logic
+Having stepped through some of the thought processes that had to happen before the game could even be designed, I then thought through exactly how the logic of our game should work. Ideally, we would be able to create scenarios of increasing difficulty. As exemplified in [Vax](http://vax.herokuapp.com/), our game would contain a short tutorial / walkthrough, explaining the core concepts of the game - including network traffic theory, etc. - and then allow them to start the game. This would familiarize the user to the way our game works, as well as the understanding required to do well in this game.
+
+## Conclusion
+This is, as of now, the main considerations we have taken going into this final project. We hope that our application will be of some real-world use. To this end, we would ideally commit several releases in the duration of this project, so that it can be tested and modified throughout this time.
